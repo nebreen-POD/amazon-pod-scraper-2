@@ -1,0 +1,9 @@
+{
+  "name": "amazon-pod-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "crawlee": "^3.14.1",
+    "playwright": "^1.45.0"
+  }
+}
